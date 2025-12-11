@@ -6,14 +6,58 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		BFD7C4502EEAAC8000CA7A83 /* MedicalAIService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFD7C44F2EEAAABF00CA7A83 /* MedicalAIService.swift */; };
+		BFD7C4522EEAB25600CA7A83 /* SpeechService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFD7C4512EEAB24E00CA7A83 /* SpeechService.swift */; };
+		BFD7C4542EEAB60F00CA7A83 /* SpeakerService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFD7C4532EEAB60700CA7A83 /* SpeakerService.swift */; };
+		BFD7C45A2EEAD7FA00CA7A83 /* Secrets.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFD7C4592EEAD7EE00CA7A83 /* Secrets.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		BFD7C4362EEAA1AE00CA7A83 /* SilverCare.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SilverCare.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		BFD7C44F2EEAAABF00CA7A83 /* MedicalAIService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MedicalAIService.swift; sourceTree = "<group>"; };
+		BFD7C4512EEAB24E00CA7A83 /* SpeechService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeechService.swift; sourceTree = "<group>"; };
+		BFD7C4532EEAB60700CA7A83 /* SpeakerService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeakerService.swift; sourceTree = "<group>"; };
+		BFD7C4592EEAD7EE00CA7A83 /* Secrets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Secrets.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		BFD7C44E2EEAA98400CA7A83 /* Exceptions for "Screens" folder in "SilverCare" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				HomeView.swift,
+			);
+			target = BFD7C4352EEAA1AE00CA7A83 /* SilverCare */;
+		};
+		BFD7C4582EEACE5700CA7A83 /* Exceptions for "Components" folder in "SilverCare" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				WaveformView.swift,
+			);
+			target = BFD7C4352EEAA1AE00CA7A83 /* SilverCare */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		BFD7C4382EEAA1AE00CA7A83 /* SilverCare */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = SilverCare;
+			sourceTree = "<group>";
+		};
+		BFD7C44A2EEAA39F00CA7A83 /* Screens */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				BFD7C44E2EEAA98400CA7A83 /* Exceptions for "Screens" folder in "SilverCare" target */,
+			);
+			path = Screens;
+			sourceTree = "<group>";
+		};
+		BFD7C4552EEACD1700CA7A83 /* Components */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				BFD7C4582EEACE5700CA7A83 /* Exceptions for "Components" folder in "SilverCare" target */,
+			);
+			path = Components;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -32,6 +76,11 @@
 		BFD7C42D2EEAA1AE00CA7A83 = {
 			isa = PBXGroup;
 			children = (
+				BFD7C4492EEAA38100CA7A83 /* Resources */,
+				BFD7C4482EEAA37A00CA7A83 /* Core */,
+				BFD7C4472EEAA37100CA7A83 /* Models */,
+				BFD7C4462EEAA35D00CA7A83 /* Services */,
+				BFD7C4452EEAA34D00CA7A83 /* UI */,
 				BFD7C4382EEAA1AE00CA7A83 /* SilverCare */,
 				BFD7C4372EEAA1AE00CA7A83 /* Products */,
 			);
@@ -43,6 +92,47 @@
 				BFD7C4362EEAA1AE00CA7A83 /* SilverCare.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		BFD7C4452EEAA34D00CA7A83 /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				BFD7C4552EEACD1700CA7A83 /* Components */,
+				BFD7C44A2EEAA39F00CA7A83 /* Screens */,
+			);
+			path = UI;
+			sourceTree = "<group>";
+		};
+		BFD7C4462EEAA35D00CA7A83 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				BFD7C4592EEAD7EE00CA7A83 /* Secrets.swift */,
+				BFD7C4532EEAB60700CA7A83 /* SpeakerService.swift */,
+				BFD7C4512EEAB24E00CA7A83 /* SpeechService.swift */,
+				BFD7C44F2EEAAABF00CA7A83 /* MedicalAIService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		BFD7C4472EEAA37100CA7A83 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		BFD7C4482EEAA37A00CA7A83 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		BFD7C4492EEAA38100CA7A83 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Resources;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -119,6 +209,10 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				BFD7C45A2EEAD7FA00CA7A83 /* Secrets.swift in Sources */,
+				BFD7C4542EEAB60F00CA7A83 /* SpeakerService.swift in Sources */,
+				BFD7C4522EEAB25600CA7A83 /* SpeechService.swift in Sources */,
+				BFD7C4502EEAAC8000CA7A83 /* MedicalAIService.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -251,13 +345,17 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = YLT6ZU3A6M;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -282,13 +380,17 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = YLT6ZU3A6M;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
